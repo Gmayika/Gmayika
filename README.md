@@ -10,7 +10,7 @@
   <a href="https://portfolio-seven-phi-faqd4ugocz.vercel.app">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/mayika-kolongo-5883b32b6">LinkedIn</a> ·
   <a href="https://orcid.org/0009-0001-9135-7448">ORCID</a> ·
-  <a href="https://github.com/MaYiKa-Group">MaYiKa Group</a>
+  <a href="https://mayikagroup.dev/en">MaYiKa Group</a>
 </p>
 
 ---
