@@ -21,6 +21,7 @@
     .p1 { animation: float 7s ease-in-out infinite; } .p2 { animation: float 9s ease-in-out infinite -3s; } .p3 { animation: float 8s ease-in-out infinite -5s; }
     .glow { animation: pulse 6s ease-in-out infinite; }
     .in { animation: fade 1.2s ease-out both; }
+    .chip { animation: fade 1s ease-out both; }
     @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
     @keyframes scan { from { transform: translateX(-300px); } to { transform: translateX(1500px); } }
     @keyframes float { 0%,100% { transform: translateY(0); opacity: .25; } 50% { transform: translateY(-26px); opacity: .8; } }
@@ -704,11 +705,17 @@
     <circle cx="900" cy="230" r="2" fill="#E8CB7E" class="p1"/>
     <circle cx="700" cy="40" r="2" fill="#B9C6D8" class="p2"/>
     <g class="in">
-      <text x="70" y="128" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#FFFFFF">Mayika Kolongo Gradi</text>
-      <rect x="70" y="150" width="96" height="4" rx="2" fill="url(#gold)"/>
-      <text x="70" y="196" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" fill="#E8CB7E">Cybersecurity &amp; Digital Forensics</text>
-      <text x="70" y="238" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#B9C6D8">Founder, MaYiKa Group  ·  Kampala, Uganda</text>
+      <text x="70" y="108" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#FFFFFF">Mayika Kolongo Gradi</text>
+      <rect x="70" y="131" width="96" height="4" rx="2" fill="url(#gold)"/>
+      <text x="70" y="174" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="600" fill="#E8CB7E">Full-Stack Software Engineer</text>
+      <text x="70" y="208" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#B9C6D8">Cybersecurity &amp; Digital Forensics  ·  Founder, MaYiKa Group</text>
     </g>
+    <g class="chip" style="animation-delay:0.60s"><rect x="70" y="228" width="136" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.07" stroke="#E8CB7E" stroke-opacity="0.55"/><text x="138.0" y="249" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E8CB7E">TypeScript</text></g>
+    <g class="chip" style="animation-delay:0.75s"><rect x="216" y="228" width="103" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.07" stroke="#E8CB7E" stroke-opacity="0.55"/><text x="267.5" y="249" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E8CB7E">Next.js</text></g>
+    <g class="chip" style="animation-delay:0.90s"><rect x="329" y="228" width="92" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.07" stroke="#E8CB7E" stroke-opacity="0.55"/><text x="375.0" y="249" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E8CB7E">NestJS</text></g>
+    <g class="chip" style="animation-delay:1.05s"><rect x="431" y="228" width="92" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.07" stroke="#E8CB7E" stroke-opacity="0.55"/><text x="477.0" y="249" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E8CB7E">Prisma</text></g>
+    <g class="chip" style="animation-delay:1.20s"><rect x="533" y="228" width="81" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.07" stroke="#E8CB7E" stroke-opacity="0.55"/><text x="573.5" y="249" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E8CB7E">Redis</text></g>
+    <g class="chip" style="animation-delay:1.35s"><rect x="624" y="228" width="103" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.07" stroke="#E8CB7E" stroke-opacity="0.55"/><text x="675.5" y="249" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#E8CB7E">Railway</text></g>
     <g transform="translate(1030 150)">
       <g class="bob">
         <ellipse cx="0" cy="0" rx="145" ry="145" fill="url(#glow)" class="glow"/>

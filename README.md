@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Mayika Kolongo Gradi, Cybersecurity and Digital Forensics, Founder of MaYiKa Group" width="100%">
+  <img src="assets/banner.svg" alt="Mayika Kolongo Gradi, Full-Stack Software Engineer, Cybersecurity and Digital Forensics, Founder of MaYiKa Group" width="100%">
 </p>
 
 <p align="center">
-  MSc candidate in Cybersecurity &amp; Digital Forensics, Uganda Christian University
+  Full-stack software engineer · MSc candidate in Cybersecurity &amp; Digital Forensics, Uganda Christian University
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 ## About
 
-I build secure software and study how it fails. My focus is cybersecurity and digital forensics, and I ship real products through MaYiKa Group, a small technology company building digital platforms for education, cloud, AI and digital services.
+I'm a full-stack software engineer who builds secure software and studies how it fails. I work across frontend, backend, data and deployment, with a focus on cybersecurity and digital forensics, and I ship real products through MaYiKa Group, a small technology company building digital platforms for education, cloud, AI and digital services.
 
 I trust logs, failures and what holds up in production over "magic."
 
@@ -31,6 +31,7 @@ A multi-tenant school management platform built for French-speaking schools in t
 - **Structure:** role-scoped access and a full academic hierarchy (Programme, Cycle, Option, Niveau, Classe, Matière).
 - **Security and trust:** privacy hardening that limits what platform administrators can see and do inside school accounts.
 - **Stack:** Next.js, NestJS, Prisma, Redis, Railway, Cloudflare.
+- **Scope:** built and shipped end to end: web app, API, database, caching, hosting and DNS.
 - **Source:** private. Happy to walk through the architecture on request.
 
 ## Other work
@@ -43,8 +44,8 @@ A multi-tenant school management platform built for French-speaking schools in t
 
 ## Focus areas
 
-- **Security:** application security, security monitoring and incident management, digital forensics, insider threat detection, audit and risk
 - **Engineering:** TypeScript, Next.js, NestJS, Prisma, Redis, Python
+- **Security:** application security, security monitoring and incident management, digital forensics, insider threat detection, audit and risk
 - **Platform:** Railway, Cloudflare, Git and GitHub
 
 ## Contact
